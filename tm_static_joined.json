@@ -1,0 +1,933 @@
+[
+ {
+  "formula": "HfCN",
+  "Tm_C": 4110,
+  "Tm_K": 4383.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "found_in": [],
+   "debye_K": null,
+   "form_ev": null,
+   "v6": null
+  }
+ },
+ {
+  "formula": "HfC",
+  "Tm_C": 3958,
+  "Tm_K": 4231.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 530.8022295808253,
+   "bulk_GPa": 239.071,
+   "shear_GPa": 177.337,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -0.41096,
+   "v6": {
+    "key": "oqmd-5523",
+    "formula_pretty": "C1 Hf1",
+    "r_prime": 7e-05,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -0.947618221250002,
+     "energy_above_hull": 6.683166666510143e-05,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 100.0,
+     "state_code": "11",
+     "state_name": "saturate",
+     "force": 0.0001,
+     "potential": -0.01,
+     "damping": 0.009901,
+     "eml": 0.01,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "TaC",
+  "Tm_C": 3768,
+  "Tm_K": 4041.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 520.1455457294794,
+   "bulk_GPa": 323.894,
+   "shear_GPa": 176.246,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -0.63999,
+   "v6": {
+    "key": "oqmd-5572",
+    "formula_pretty": "C1 Ta1",
+    "r_prime": 0.015746,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -0.583268448750001,
+     "energy_above_hull": -0.009341377704659704,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 1.80284,
+     "state_code": "10",
+     "state_name": "converge",
+     "force": 0.30767,
+     "potential": -0.55468,
+     "damping": 0.356781,
+     "eml": 0.55468,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "NbC",
+  "Tm_C": 3490,
+  "Tm_K": 3763.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 714.8124166538719,
+   "bulk_GPa": 296.238,
+   "shear_GPa": 180.981,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6"
+   ],
+   "form_ev": -0.52754,
+   "v6": {
+    "key": "oqmd-6565",
+    "formula_pretty": "C1 Nb1",
+    "r_prime": 0.086055,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -0.46718480875,
+     "energy_above_hull": 0.04106402288984479,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 1.065225,
+     "state_code": "10",
+     "state_name": "converge_phase_transition",
+     "force": 0.881287,
+     "potential": -0.938769,
+     "damping": 0.484209,
+     "eml": 0.938769,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "ZrC",
+  "Tm_C": 3400,
+  "Tm_K": 3673.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 689.018805617314,
+   "bulk_GPa": 219.051,
+   "shear_GPa": 159.251,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -0.96724,
+   "v6": {
+    "key": "oqmd-5209",
+    "formula_pretty": "C1 Zr1",
+    "r_prime": 2.878941,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": 0.41684113625,
+     "energy_above_hull": 1.228850269999999,
+     "is_stable": false,
+     "below_hull": false
+    },
+    "fdne": {
+     "a": -0.459233,
+     "state_code": "01",
+     "state_name": "diffuse",
+     "force": 4.741703,
+     "potential": 2.177545,
+     "damping": 1.849224,
+     "eml": 2.177545,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "HfN",
+  "Tm_C": 3385,
+  "Tm_K": 3658.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 504.55632509267036,
+   "bulk_GPa": 270.382,
+   "shear_GPa": 164.261,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -1.92482,
+   "v6": {
+    "key": "oqmd-810158",
+    "formula_pretty": "Hf1 N1",
+    "r_prime": 1.156381,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -0.863143425171753,
+     "energy_above_hull": 1.0096865650000009,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": -0.063101,
+     "state_code": "01",
+     "state_name": "diffuse",
+     "force": 251.146807,
+     "potential": 15.847612,
+     "damping": 1.067351,
+     "eml": 15.847612,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "HfB2",
+  "Tm_C": 3380,
+  "Tm_K": 3653.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 711.366588535673,
+   "bulk_GPa": 252.303,
+   "shear_GPa": 244.359,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -1.0069,
+   "v6": {
+    "key": "oqmd-7419",
+    "formula_pretty": "B2 Hf1",
+    "r_prime": 2.5e-05,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -1.023464675,
+     "energy_above_hull": 2.534666666731411e-05,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 100.0,
+     "state_code": "11",
+     "state_name": "saturate",
+     "force": 0.0001,
+     "potential": -0.01,
+     "damping": 0.009901,
+     "eml": 0.01,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "ThO2",
+  "Tm_C": 3350,
+  "Tm_K": 3623.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 411.05481399874293,
+   "bulk_GPa": 188.295,
+   "shear_GPa": 91.197,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -4.1762,
+   "v6": {
+    "key": "oqmd-161494",
+    "formula_pretty": "O2 Th1",
+    "r_prime": 0.033022,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -4.10115546266666,
+     "energy_above_hull": 0.1357581133333401,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 1.481198,
+     "state_code": "10",
+     "state_name": "converge",
+     "force": 0.455799,
+     "potential": -0.675129,
+     "damping": 0.403031,
+     "eml": 0.675129,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "ZrB2",
+  "Tm_C": 3245,
+  "Tm_K": 3518.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 921.1756812124759,
+   "bulk_GPa": 237.763,
+   "shear_GPa": 227.984,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6"
+   ],
+   "form_ev": -1.00849,
+   "v6": {
+    "key": "oqmd-7199",
+    "formula_pretty": "B2 Zr1",
+    "r_prime": 6.8e-05,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -0.991685520000001,
+     "energy_above_hull": 6.815333333276552e-05,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 100.0,
+     "state_code": "11",
+     "state_name": "saturate",
+     "force": 0.0001,
+     "potential": -0.01,
+     "damping": 0.009901,
+     "eml": 0.01,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "TiB2",
+  "Tm_C": 3225,
+  "Tm_K": 3498.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 1207.1367849542269,
+   "bulk_GPa": 254.22,
+   "shear_GPa": 257.473,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -1.04833,
+   "v6": {
+    "key": "oqmd-7135",
+    "formula_pretty": "B2 Ti1",
+    "r_prime": 2e-06,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -1.06683323459542,
+     "energy_above_hull": 2.433333334606047e-06,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 100.0,
+     "state_code": "11",
+     "state_name": "saturate",
+     "force": 0.0001,
+     "potential": -0.01,
+     "damping": 0.009901,
+     "eml": 0.01,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "TiC",
+  "Tm_C": 3100,
+  "Tm_K": 3373.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 903.163037587526,
+   "bulk_GPa": 251.478,
+   "shear_GPa": 172.363,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6"
+   ],
+   "form_ev": -0.91993,
+   "v6": {
+    "key": "oqmd-6640",
+    "formula_pretty": "C1 Ti1",
+    "r_prime": 6e-06,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -0.804124935643131,
+     "energy_above_hull": 4.50499999993248e-06,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 100.0,
+     "state_code": "11",
+     "state_name": "saturate",
+     "force": 0.0001,
+     "potential": -0.01,
+     "damping": 0.009901,
+     "eml": 0.01,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "NbB2",
+  "Tm_C": 3050,
+  "Tm_K": 3323.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 852.3885122259443,
+   "bulk_GPa": 286.562,
+   "shear_GPa": 201.475,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -0.65103,
+   "v6": {
+    "key": "oqmd-7314",
+    "formula_pretty": "B2 Nb1",
+    "r_prime": 0.00325,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -0.69505215,
+     "energy_above_hull": -0.002291605309578948,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 2.488081,
+     "state_code": "10",
+     "state_name": "converge",
+     "force": 0.161537,
+     "potential": -0.401916,
+     "damping": 0.286691,
+     "eml": 0.401916,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "TaB2",
+  "Tm_C": 3040,
+  "Tm_K": 3313.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 637.2718062276554,
+   "bulk_GPa": 303.164,
+   "shear_GPa": 199.428,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -0.59576,
+   "v6": {
+    "key": "oqmd-7269",
+    "formula_pretty": "B2 Ta1",
+    "r_prime": 0.040975,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -0.649001016666666,
+     "energy_above_hull": 0.02700233572984234,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 1.387485,
+     "state_code": "10",
+     "state_name": "converge",
+     "force": 0.51945,
+     "potential": -0.720729,
+     "damping": 0.418851,
+     "eml": 0.720729,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "TiN",
+  "Tm_C": 2950,
+  "Tm_K": 3223.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 927.5766306534068,
+   "bulk_GPa": 278.511,
+   "shear_GPa": 191.577,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -1.01684,
+   "v6": {
+    "key": "oqmd-817464",
+    "formula_pretty": "N1 Ti1",
+    "r_prime": 0.883077,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -0.958777449564884,
+     "energy_above_hull": 0.855505125000001,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 0.054001,
+     "state_code": "01",
+     "state_name": "diffuse",
+     "force": 342.917677,
+     "potential": -18.518037,
+     "damping": 0.948765,
+     "eml": 18.518037,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "ZrN",
+  "Tm_C": 2950,
+  "Tm_K": 3223.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 652.7984212317297,
+   "bulk_GPa": 247.481,
+   "shear_GPa": 147.586,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6"
+   ],
+   "form_ev": -1.59607,
+   "v6": {
+    "key": "oqmd-5213",
+    "formula_pretty": "N1 Zr1",
+    "r_prime": 0.975417,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -0.898906637671752,
+     "energy_above_hull": 0.8865630099999997,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 0.01081,
+     "state_code": "01",
+     "state_name": "diffuse",
+     "force": 8558.059652,
+     "potential": -92.509781,
+     "damping": 0.989306,
+     "eml": 92.509781,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "MgO",
+  "Tm_C": 2852,
+  "Tm_K": 3125.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 902.1678023491199,
+   "bulk_GPa": 151.45,
+   "shear_GPa": 118.82,
+   "src": "mp_elastic",
+   "found_in": [
+    "V4",
+    "V5",
+    "V6"
+   ],
+   "form_ev": -2.8907,
+   "v6": {
+    "key": "oqmd-5281",
+    "formula_pretty": "Mg1 O1",
+    "r_prime": 0.000132,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -2.94594340252271,
+     "energy_above_hull": 0.0003888750000022867,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 100.0,
+     "state_code": "11",
+     "state_name": "saturate",
+     "force": 0.0001,
+     "potential": -0.01,
+     "damping": 0.009901,
+     "eml": 0.01,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "VC",
+  "Tm_C": 2810,
+  "Tm_K": 3083.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 949.7901030267096,
+   "bulk_GPa": 306.705,
+   "shear_GPa": 208.742,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6"
+   ],
+   "form_ev": -0.48335,
+   "v6": {
+    "key": "oqmd-5529",
+    "formula_pretty": "C1 V1",
+    "r_prime": 0.221691,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -0.392428928749998,
+     "energy_above_hull": 0.0892149011264321,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 0.654252,
+     "state_code": "01",
+     "state_name": "diffuse",
+     "force": 2.336201,
+     "potential": -1.528464,
+     "damping": 0.604503,
+     "eml": 1.528464,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "ZrO2",
+  "Tm_C": 2715,
+  "Tm_K": 2988.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 548.780144344584,
+   "bulk_GPa": 212.032,
+   "shear_GPa": 84.375,
+   "src": "mp_elastic",
+   "found_in": [
+    "V4",
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -3.64248,
+   "v6": {
+    "key": "oqmd-7712",
+    "formula_pretty": "O2 Zr1",
+    "r_prime": 0.019125,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -3.5646174672525,
+     "energy_above_hull": 0.06836496333334008,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 1.718396,
+     "state_code": "10",
+     "state_name": "converge",
+     "force": 0.338652,
+     "potential": -0.581938,
+     "damping": 0.367864,
+     "eml": 0.581938,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "TaN",
+  "Tm_C": 2700,
+  "Tm_K": 2973.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 464.3678441848625,
+   "bulk_GPa": 330.533,
+   "shear_GPa": 142.307,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -0.98618,
+   "v6": {
+    "key": "oqmd-4069",
+    "formula_pretty": "N1 Ta1",
+    "r_prime": 0.02208,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -1.25385496767175,
+     "energy_above_hull": 0.02790625999999996,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 1.655996,
+     "state_code": "10",
+     "state_name": "converge",
+     "force": 0.364655,
+     "potential": -0.603866,
+     "damping": 0.376507,
+     "eml": 0.603866,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "CaO",
+  "Tm_C": 2613,
+  "Tm_K": 2886.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 457.4918205530658,
+   "bulk_GPa": 86.059,
+   "shear_GPa": 34.214,
+   "src": "mp_elastic",
+   "found_in": [
+    "V4",
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -3.2614,
+   "v6": {
+    "key": "oqmd-5581",
+    "formula_pretty": "Ca1 O1",
+    "r_prime": 0.000711,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -3.19367239793938,
+     "energy_above_hull": 0.0022793949999972973,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 100.0,
+     "state_code": "11",
+     "state_name": "saturate",
+     "force": 0.0001,
+     "potential": -0.01,
+     "damping": 0.009901,
+     "eml": 0.01,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "NbN",
+  "Tm_C": 2573,
+  "Tm_K": 2846.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 622.9302328464177,
+   "bulk_GPa": 304.766,
+   "shear_GPa": 139.843,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -1.19239,
+   "v6": {
+    "key": "oqmd-5115",
+    "formula_pretty": "N1 Nb1",
+    "r_prime": 0.209813,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -0.972483847671754,
+     "energy_above_hull": 0.20613739999999592,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 0.678169,
+     "state_code": "01",
+     "state_name": "diffuse",
+     "force": 2.174326,
+     "potential": -1.47456,
+     "damping": 0.595888,
+     "eml": 1.47456,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "SiC",
+  "Tm_C": 2545,
+  "Tm_K": 2818.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 1146.446941294528,
+   "bulk_GPa": 213.563,
+   "shear_GPa": 186.481,
+   "src": "mp_elastic",
+   "found_in": [
+    "V4",
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -0.2438,
+   "v6": {
+    "key": "oqmd-3911",
+    "formula_pretty": "C1 Si1",
+    "r_prime": 1.36542,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": 0.53431968375,
+     "energy_above_hull": 0.7432248316666671,
+     "is_stable": false,
+     "below_hull": false
+    },
+    "fdne": {
+     "a": -0.135266,
+     "state_code": "01",
+     "state_name": "diffuse",
+     "force": 54.653956,
+     "potential": 7.392831,
+     "damping": 1.156425,
+     "eml": 7.392831,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "Al2O3",
+  "Tm_C": 2072,
+  "Tm_K": 2345.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 926.0367357982788,
+   "bulk_GPa": 231.003,
+   "shear_GPa": 128.563,
+   "src": "mp_elastic",
+   "found_in": [
+    "V4",
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -3.20783,
+   "v6": {
+    "key": "oqmd-145254",
+    "formula_pretty": "Al2 O3",
+    "r_prime": 0.003519,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -3.25358295452725,
+     "energy_above_hull": 0.011483072999999955,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 2.453637,
+     "state_code": "10",
+     "state_name": "converge",
+     "force": 0.166104,
+     "potential": -0.407558,
+     "damping": 0.28955,
+     "eml": 0.407558,
+     "mu": 1.0
+    }
+   }
+  }
+ },
+ {
+  "formula": "VN",
+  "Tm_C": 2050,
+  "Tm_K": 2323.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)",
+  "static": {
+   "debye_K": 825.8337962334425,
+   "bulk_GPa": 316.753,
+   "shear_GPa": 162.007,
+   "src": "mp_elastic",
+   "found_in": [
+    "V5",
+    "V6",
+    "OQMD"
+   ],
+   "form_ev": -1.13291,
+   "v6": {
+    "key": "oqmd-5722",
+    "formula_pretty": "N1 V1",
+    "r_prime": 0.181641,
+    "r_prime_formula": "|EaH|/(|FormE|+0.01)",
+    "thermo": {
+     "formation_energy_per_atom": -1.05877331267175,
+     "energy_above_hull": 0.1941325599999999,
+     "is_stable": false,
+     "below_hull": true
+    },
+    "fdne": {
+     "a": 0.740787,
+     "state_code": "01",
+     "state_name": "diffuse",
+     "force": 1.822271,
+     "potential": -1.349915,
+     "damping": 0.574453,
+     "eml": 1.349915,
+     "mu": 1.0
+    }
+   }
+  }
+ }
+]

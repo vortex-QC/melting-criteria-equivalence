@@ -1,0 +1,146 @@
+[
+ {
+  "formula": "HfCN",
+  "Tm_C": 4110,
+  "Tm_K": 4383.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "HfC",
+  "Tm_C": 3958,
+  "Tm_K": 4231.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "TaC",
+  "Tm_C": 3768,
+  "Tm_K": 4041.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "NbC",
+  "Tm_C": 3490,
+  "Tm_K": 3763.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "ZrC",
+  "Tm_C": 3400,
+  "Tm_K": 3673.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "HfN",
+  "Tm_C": 3385,
+  "Tm_K": 3658.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "HfB2",
+  "Tm_C": 3380,
+  "Tm_K": 3653.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "ThO2",
+  "Tm_C": 3350,
+  "Tm_K": 3623.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "ZrB2",
+  "Tm_C": 3245,
+  "Tm_K": 3518.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "TiB2",
+  "Tm_C": 3225,
+  "Tm_K": 3498.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "TiC",
+  "Tm_C": 3100,
+  "Tm_K": 3373.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "NbB2",
+  "Tm_C": 3050,
+  "Tm_K": 3323.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "TaB2",
+  "Tm_C": 3040,
+  "Tm_K": 3313.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "TiN",
+  "Tm_C": 2950,
+  "Tm_K": 3223.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "ZrN",
+  "Tm_C": 2950,
+  "Tm_K": 3223.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "MgO",
+  "Tm_C": 2852,
+  "Tm_K": 3125.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "VC",
+  "Tm_C": 2810,
+  "Tm_K": 3083.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "ZrO2",
+  "Tm_C": 2715,
+  "Tm_K": 2988.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "TaN",
+  "Tm_C": 2700,
+  "Tm_K": 2973.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "CaO",
+  "Tm_C": 2613,
+  "Tm_K": 2886.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "NbN",
+  "Tm_C": 2573,
+  "Tm_K": 2846.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "SiC",
+  "Tm_C": 2545,
+  "Tm_K": 2818.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "Al2O3",
+  "Tm_C": 2072,
+  "Tm_K": 2345.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ },
+ {
+  "formula": "VN",
+  "Tm_C": 2050,
+  "Tm_K": 2323.15,
+  "source": "Wikipedia UHTC Table1 (Cedillos-Barraza 2016 等)"
+ }
+]
